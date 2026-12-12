@@ -1,0 +1,1 @@
+# KECERDASAN-BUATAN_E1E12066_Roihan-fajrur-ramadhan
